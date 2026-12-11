@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <radialGradient id="bg" cx="35%" cy="28%" r="75%">
+      <stop offset="0%" stop-color="#1E1916" />
+      <stop offset="65%" stop-color="#0B0B0F" />
+      <stop offset="100%" stop-color="#050507" />
+    </radialGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F5D6A7" />
+      <stop offset="55%" stop-color="#D9A86C" />
+      <stop offset="100%" stop-color="#8C6239" />
+    </linearGradient>
+  </defs>
+
+  <!-- Obsidian circular seal -->
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#bg)" />
+  <rect x="3" y="3" width="58" height="58" rx="15" stroke="url(#gold)" stroke-width="1.5" stroke-opacity="0.7" />
+
+  <!-- Subtle tilted orbital ring -->
+  <ellipse
+    cx="32"
+    cy="34"
+    rx="23"
+    ry="8.5"
+    stroke="url(#gold)"
+    stroke-width="1"
+    stroke-opacity="0.38"
+    transform="rotate(-14 32 34)"
+  />
+
+  <!-- Minimalist editorial serif K monogram -->
+  <path
+    d="M21 18H26.2V31.4L38.2 18H44.6L31.4 32.1L45.5 47H38.9L26.2 33.1V47H21V18Z"
+    fill="#FBF8F3"
+  />
+
+  <!-- Signature vermilion hanko accent dot -->
+  <circle cx="47.5" cy="18.5" r="3.4" fill="#D9531E" />
+</svg>
